@@ -4,14 +4,8 @@
 	"name": "personal-website",
 	"compatibility_date": "2026-11-01",
 
-	// Only runs for requests that don't match a static file (i.e. /api/contact).
-	"main": "src/worker.js",
-
-	// Serve the repo root as static files, minus what .assetsignore lists.
-	"assets": {
-		"directory": ".",
-		"binding": "ASSETS"
-	},
+	// No "main" or "assets" here: @sveltejs/adapter-cloudflare sets the Worker entry
+	// and the static assets directory when it builds (see vite.config.ts).
 
 	// Keeps Worker logs (console.error) visible in the dashboard.
 	"observability": {

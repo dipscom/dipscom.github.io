@@ -1,5 +1,5 @@
 import { svelteDevtools } from '@sveltejs/vite-devtools-svelte';
-import adapter from '@sveltejs/adapter-static';
+import adapter from '@sveltejs/adapter-cloudflare';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
@@ -13,8 +13,8 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 
-			// Prerenders every route to static HTML in build/.
-			// Page options (prerender, csr, trailingSlash) live in src/routes/+layout.ts.
+			// Builds the Cloudflare Worker "personal-website" (see wrangler.jsonc).
+			// Pages are prerendered (src/routes/+layout.ts); only /api/contact runs on the Worker.
 			adapter: adapter()
 		})
 	],
