@@ -1,3 +1,7 @@
+<svelte:head>
+	<title>Notes - Pedro Tavares</title>
+</svelte:head>
+
 <h2>My story thus far</h2>
 
 <p>

@@ -26,8 +26,8 @@ export default {
 };
 
 async function handleContact(request, env) {
-	const thanks = redirect(request, '/contact/thanks/');
-	const error = redirect(request, '/contact/error/');
+	const thanks = redirect(request, '/contact/thanks');
+	const error = redirect(request, '/contact/error');
 
 	let form;
 	try {
